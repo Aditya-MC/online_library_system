@@ -3,8 +3,8 @@
 Deployed on GitHub Pages with correct SPA routing .
 
 ## Github links
-## Repo link: https://github.com/Aditya-MC/online_library_system
-## Live Server Link:  https://aditya-mc.github.io/online_library_system/
+Repo link: https://github.com/Aditya-MC/online_library_system
+Live Server Link:  https://aditya-mc.github.io/online_library_system/
 
 ## Features (per assignment)
 - **Home**: Welcome message, categories list, popular books, Navbar (Home, Browse Books, Add Book)

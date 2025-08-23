@@ -1,12 +1,21 @@
-# React + Vite
+# Online Library (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Deployed on GitHub Pages with correct SPA routing .
 
-Currently, two official plugins are available:
+## Github links
+## Repo link: https://github.com/Aditya-MC/online_library_system
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features (per assignment)
+- **Home**: Welcome message, categories list, popular books, Navbar (Home, Browse Books, Add Book)
+- **Browse Books**: Dynamic route `/books/:category`, search by title/author, book list with "View Details"
+- **Book Details**: Dynamic route `/book/:id`, shows title/author/description/rating, back to Browse
+- **Add Book**: Form with validation; uses **Redux Toolkit** to add book; redirects to `/books/:category` after submit
+- **404 Page**: Friendly page with link back to Home
+- **Redux**: Manages central book list state
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Scripts
+```bash
+npm install
+npm run dev       # local development
+npm run build     # build to dist/
+npm run deploy    # builds & publishes to gh-pages branch
